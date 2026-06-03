@@ -23,9 +23,9 @@ Here are some ideas to get you started:
 * Specializing in Java, Javascript, Spring Boot, Angular, and microservices. 
 * Skilled in designing, building, and supporting large scale systems with expertise in databases (RDBMS & NoSQL), cloud platforms (Azure and AWS) and agile practices. 
 * Strong track record in production support, cross-team collaboration, and delivering secure, scalable, and resilient applications. 
-* Pursuing a Graduate Certificate in Data Analytics to expand expertise in modern data-driven solutions.
+* Pursuing a Master Of Science In Data Analytics to expand expertise in modern data-driven solutions.
 
 ## Education
 * Bachelor of Science in Electrical Engineering w/ Computer Science Minor (ABET Accredited), Ohio Northern University
 * Database Programming Certificate, Northwest State Community College
-* Data Analytics Graduate Certificate, Franklin University **(Currently Enrolled)**
+* Master Of Science In Data Analytics, Franklin University **(Currently Enrolled)**
